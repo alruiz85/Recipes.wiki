@@ -16,7 +16,7 @@ Las principales ventajas de utilizar esta arquitectura es que nuestro código se
 * Dagger2: Inyección de dependencias. 
 * Butterknife: Inyección de vistas.
 * Retrofit: Cliente HTTP para consumo de servicios web.
-* GSON: Librería para convertir JSON en su equivalente en un objeto JAVA.
+* GSON: Librería para convertir JSON a su equivalente objeto JAVA.
 * Glide: Permite la carga de imágenes de una manera eficiente, además de integrar funcionalidades de caché. 
 
 ## Funcionalidades implementadas
