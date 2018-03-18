@@ -1,5 +1,3 @@
-Welcome to the Recipes wiki!
-
 Recipes es un buscador de recetas para Android que utiliza que la API pública de RecipePuppy.
 [Link](http://www.recipepuppy.com/about/api/)
 
